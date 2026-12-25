@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九幺免费在线观看网页_九幺直播流畅观看入口_九幺高清资源平台</title>
+<meta name="description" content="九幺免费在线观看网页，提供九幺直播流畅观看入口与九幺高清资源平台体验说明，涵盖移动端适配、清晰度选择、播放优化与常见问题解答，帮助用户快速了解站点服务与使用方式。">
+<meta name="keywords" content="九幺免费在线观看网页,九幺直播,九幺高清资源">
+<meta name="author" content="九幺">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="九幺免费在线观看网页_九幺直播流畅观看入口_九幺高清资源平台">
+<meta property="og:description" content="九幺免费在线观看网页，提供九幺直播流畅观看入口与九幺高清资源平台体验说明。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb8;
+  --brand-3:#7fc4e8;
+  --accent:#f0a03c;
+  --ink:#16202b;
+  --ink-2:#3d4c5c;
+  --ink-3:#6b7c8d;
+  --line:#dbe5ee;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,78,121,.10);
+  --shadow-lg:0 14px 40px rgba(31,78,121,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.6vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;outline:2px solid var(--brand-2)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:clamp(1.15rem,1.8vw,1.4rem);
+  font-weight:800;color:var(--brand);letter-spacing:1px;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.62em;height:.62em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  box-shadow:0 0 0 4px rgba(47,127,184,.16);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--brand);
+  font-size:1.15rem;line-height:1;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-weight:500;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(47,127,184,.12);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#123a5c 0%,#1f4e79 45%,#2f7fb8 100%);
+  color:#eaf4fb;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -55% auto;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(127,196,232,.30),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,3rem);align-items:center;position:relative;z-index:1}
+.hero-kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  border:1px solid rgba(127,196,232,.5);border-radius:999px;
+  padding:.2rem .85rem;margin-bottom:1rem;color:#bfe0f5;
+}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#ffd79a}
+.hero p{color:#c9e2f2;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;
+  font-weight:600;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,background .2s,box-shadow .2s;
+  font-size:.96rem;
+}
+.btn-primary{background:var(--accent);color:#2b1a02;box-shadow:0 8px 22px rgba(240,160,60,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#ffb658}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf4fb;border-color:rgba(234,244,251,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.18);
+  transform:perspective(900px) rotateY(-4deg);
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd79a}
+.hero-stats div span{font-size:.82rem;color:#a9cde6}
+
+/* section */
+.section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.6rem}
+.section-head .eyebrow{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.section-head p{color:var(--ink-3);margin-bottom:0}
+.section-alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card h3{color:var(--brand);margin-bottom:.45rem}
+.card p{color:var(--ink-2);margin:0;font-size:.95rem}
+.card .tagline{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:1px;margin-bottom:.3rem}
+
+/* filter toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;cursor:pointer;font-size:.9rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.search{
+  display:flex;gap:.5rem;margin-left:auto;
+}
+.search input{
+  border:1px solid var(--line);border-radius:999px;padding:.48rem 1rem;
+  font-size:.92rem;color:var(--ink);background:#fff;min-width:min(260px,60vw);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,184,.18)}
+.empty-note{color:var(--ink-3);font-size:.92rem;margin-top:.4rem;display:none}
+
+/* media list */
+.media-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s;
+}
+.media-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.media-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.media-body{padding:1rem 1.05rem 1.15rem}
+.media-body h3{font-size:1.05rem;color:var(--ink);margin-bottom:.35rem}
+.media-meta{font-size:.82rem;color:var(--ink-3);margin-bottom:.7rem}
+.media-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.83rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.mini-btn[aria-pressed="true"]{background:#fde9d1;border-color:var(--accent);color:#8a5300}
+.mini-btn.liked{background:#e6f4ea;border-color:#8fce9f;color:#1d6b32}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,3rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow-lg)}
+.split h2{margin-bottom:.7rem}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.65rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.62rem;height:.62rem;
+  border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;
+  width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.95rem;
+  display:grid;place-items:center;box-shadow:0 6px 14px rgba(31,78,121,.3);
+}
+.step h3{font-size:1rem;margin-top:.5rem;color:var(--brand)}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a-inner{padding:0 1.15rem 1rem}
+
+/* note/quote */
+.quote{
+  background:linear-gradient(135deg,#e8f3fa,#f6fbff);
+  border-left:4px solid var(--brand-2);border-radius:12px;
+  padding:1.2rem 1.3rem;color:var(--ink-2);font-size:.96rem;
+}
+
+/* footer */
+.site-footer{background:#123a5c;color:#bfd8e9;padding:2.4rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#bfd8e9}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9fc0d6;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+  font-size:1.1rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.to-top:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{transform:none;order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 5vw 1rem;box-shadow:var(--shadow)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .search{margin-left:0;width:100%}
+  .search input{width:100%;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:480px){
+  .card{padding:1.05rem}
+  .btn{padding:.65rem 1.15rem;font-size:.92rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="九幺首页">九幺</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#platform" class="active">平台概览</a></li>
+        <li><a href="#resources">资源筛选</a></li>
+        <li><a href="#quality">观看体验</a></li>
+        <li><a href="#steps">使用步骤</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-kicker">九幺免费在线观看网页</span>
+        <h1>九幺免费在线观看网页，让<em>流畅观看</em>成为日常习惯</h1>
+        <p>以轻量页面与清晰分流为核心，九幺围绕「九幺免费在线观看网页」打磨观看体验：首屏加载快、分类直达、移动端适配稳定。无论在家用大屏还是通勤路上用手机，都能快速找到想看的九幺内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览资源分类</a>
+          <a class="btn btn-ghost" href="#quality">了解观看体验</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 类</strong><span>内容分类</span></div>
+          <div><strong>4 档</strong><span>清晰度选择</span></div>
+          <div><strong>3 端</strong><span>手机·平板·桌面</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/jiuyao-hero/820/560" alt="九幺免费在线观看网页在多设备上呈现的清爽界面示意" width="820" height="560" loading="eager" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="platform">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Platform Overview</span>
+        <h2>九幺免费在线观看网页的平台定位</h2>
+        <p>九幺并非单一播放窗口，而是一套围绕「找得到、连得上、看得顺」组织的观看入口。页面结构清晰、信息层级克制，让用户在三步之内完成从浏览到播放的完整动作。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="tagline">入口设计</div>
+          <h3>直达式入口</h3>
+          <p>首页聚合高频分类与热门条目，减少无效跳转。九幺免费在线观看网页把常用入口放在首屏可见区域，移动端同样保持一屏内可触达。</p>
+        </article>
+        <article class="card reveal">
+          <div class="tagline">内容组织</div>
+          <h3>主题化分类</h3>
+          <p>按题材、时长、清晰度与更新节奏建立多维标签，九幺直播与点播内容分区清楚，检索时不必反复翻页。</p>
+        </article>
+        <article class="card reveal">
+          <div class="tagline">稳定性</div>
+          <h3>多线路备用</h3>
+          <p>关键节点配置备用线路，遇到拥塞时自动提示切换。九幺高清资源在弱网环境下也会优先保证画面连续，而非一味追求码率。</p>
+        </article>
+        <article class="card reveal">
+          <div class="tagline">移动优先</div>
+          <h3>触屏友好</h3>
+          <p>按钮尺寸、间距与字号按触屏习惯设计，横竖屏切换时布局自适应重排，避免误触与内容溢出。</p>
+        </article>
+        <article class="card reveal">
+          <div class="tagline">页面性能</div>
+          <h3>轻量与延迟加载</h3>
+          <p>图片采用延迟加载与合理尺寸，减少首屏阻塞；样式与脚本保持精简，让九幺免费在线观看网页在移动网络下也能较快呈现。</p>
+        </article>
+        <article class="card reveal">
+          <div class="tagline">信息透明</div>
+          <h3>说明清晰</h3>
+          <p>每条内容标注更新状态、清晰度与时长，阅读前即可预期观看体验，减少点击后的落差感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="resources">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Resource Filter</span>
+        <h2>资源分类与快速筛选</h2>
+        <p>使用标签与关键词自由组合，快速缩小范围。点击标签可切换筛选条件，输入关键词则实时过滤当前结果。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="chips" role="tablist" aria-label="资源分类标签">
+          <button class="chip" role="tab" aria-selected="true" data-cat="all">全部</button>
+          <button class="chip" role="tab" aria-selected="false" data-cat="live">九幺直播</button>
+          <button class="chip" role="tab" aria-selected="false" data-cat="hd">高清资源</button>
+          <button class="chip" role="tab" aria-selected="false" data-cat="short">短时观看</button>
+          <button class="chip" role="tab" aria-selected="false" data-cat="series">系列合集</button>
+        </div>
+        <div class="search">
+          <label for="searchInput" class="skip">筛选资源关键词</label>
+          <input id="searchInput" type="search" placeholder="输入关键词筛选，如 直播 / 高清" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="mediaGrid">
+        <article class="media-card" data-cat="live" data-title="九幺直播热点直击">
+          <img src="https://picsum.photos/seed/jiuyao-1/640/360" alt="九幺直播热点直击的画面缩略图" width="640" height="360" loading="lazy">
+          <div class="media-body">
+            <h3>九幺直播·热点直击</h3>
+            <div class="media-meta">直播 · 高清 · 约 90 分钟</div>
+            <div class="media-actions">
+              <button class="mini-btn like-btn" data-likes="128" aria-pressed="false">👍 <span class="num">128</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="hd" data-title="九幺高清资源精选">
+          <img src="https://picsum.photos/seed/jiuyao-2/640/360" alt="九幺高清资源精选的画面缩略图" width="640" height="360" loading="lazy">
+          <div class="media-body">
+            <h3>九幺高清资源·精选</h3>
+            <div class="media-meta">点播 · 1080P · 约 60 分钟</div>
+            <div class="media-actions">
+              <button class="mini-btn like-btn" data-likes="96" aria-pressed="false">👍 <span class="num">96</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="short" data-title="九幺短时观看片段">
+          <img src="https://picsum.photos/seed/jiuyao-3/640/360" alt="九幺短时观看片段的画面缩略图" width="640" height="360" loading="lazy">
+          <div class="media-body">
+            <h3>九幺短时观看·片段</h3>
+            <div class="media-meta">短片 · 720P · 约 8 分钟</div>
+            <div class="media-actions">
+              <button class="mini-btn like-btn" data-likes="57" aria-pressed="false">👍 <span class="num">57</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="series" data-title="九幺系列合集专题">
+          <img src="https://picsum.photos/seed/jiuyao-4/640/360" alt="九幺系列合集专题的画面缩略图" width="640" height="360" loading="lazy">
+          <div class="media-body">
+            <h3>九幺系列合集·专题</h3>
+            <div class="media-meta">合集 · 多集 · 持续更新</div>
+            <div class="media-actions">
+              <button class="mini-btn like-btn" data-likes="143" aria-pressed="false">👍 <span class="num">143</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="live" data-title="九幺直播现场连线">
+          <img src="https://picsum.photos/seed/jiuyao-5/640/360" alt="九幺直播现场连线的画面缩略图" width="640" height="360" loading="lazy">
+          <div class="media-body">
+            <h3>九幺直播·现场连线</h3>
+            <div class="media-meta">直播 · 高清 · 约 75 分钟</div>
+            <div class="media-actions">
+              <button class="mini-btn like-btn" data-likes="88" aria-pressed="false">👍 <span class="num">88</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="hd" data-title="九幺高清资源夜间档">
+          <img src="https://picsum.photos/seed/jiuyao-6/640/360" alt="九幺高清资源夜间档的画面缩略图" width="640" height="360" loading="lazy">
+          <div class="media-body">
+            <h3>九幺高清资源·夜间档</h3>
+            <div class="media-meta">点播 · 1080P · 约 55 分钟</div>
+            <div class="media-actions">
+              <button class="mini-btn like-btn" data-likes="72" aria-pressed="false">👍 <span class="num">72</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的资源，请尝试更换关键词或切换分类标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="quality">
+    <div class="container split">
+      <figure class="reveal">
+        <img src="https://picsum.photos/seed/jiuyao-quality/760/520" alt="九幺免费在线观看网页清晰度与流畅度设置示意" width="760" height="520" loading="lazy">
+      </figure>
+      <div class="reveal">
+        <span class="eyebrow" style="color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px">Viewing Experience</span>
+        <h2>九幺高清资源的清晰度与流畅度平衡</h2>
+        <p>观看体验的差异往往不在峰值码率，而在自适应策略是否贴合真实网络。九幺免费在线观看网页提供四档清晰度，并在缓冲设置与播放器交互上做减法，让用户无需反复调整。</p>
+        <ul class="checklist">
+          <li><strong>智能清晰度：</strong>根据当前带宽自动选择起始档位，避免一开始就加载过高码率。</li>
+          <li><strong>手动锁定：</strong>认准某一清晰度后可固定档位，九幺直播观看过程中不随意跳变。</li>
+          <li><strong>缓冲提示：</strong>网络波动时给出可预期提示，并建议切换备用线路。</li>
+          <li><strong>播放记忆：</strong>返回页面时尽量保留进度，减少重复寻找。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="steps">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">How It Works</span>
+        <h2>四步完成一次流畅观看</h2>
+        <p>流程尽量短：浏览、选择、播放、调整。每一步都有明确的页面反馈，避免用户处在不确定状态。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>浏览入口</h3>
+          <p>通过首页分类、标签或关键词进入目标区域，九幺免费在线观看网页的首屏已提供常用路径。</p>
+        </div>
+        <div class="step reveal">
+          <h3>选择资源</h3>
+          <p>查看时长、清晰度与更新状态，结合当前网络情况选择合适档位，减少等待。</p>
+        </div>
+        <div class="step reveal">
+          <h3>开始播放</h3>
+          <p>点击后进入播放界面，九幺直播内容会提示实时状态，点播内容则显示进度与线路信息。</p>
+        </div>
+        <div class="step reveal">
+          <h3>调整与收藏</h3>
+          <p>按需切换清晰度或线路，喜欢的条目可收藏，方便下次直接回到目标位置。</p>
+        </div>
+      </div>
+      <div class="quote reveal" style="margin-top:1.6rem">
+        小提示：在移动网络下，优先选择 720P 并保持稳定的竖屏或横屏方向，通常比频繁切换清晰度更省电、更连贯。九幺高清资源的切换操作在播放器右下角完成，不需要退出页面。
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于九幺的常见问题</h2>
+        <p>以下整理来自日常使用中最高频的疑问，覆盖访问、播放与页面适配等方面。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">九幺免费在线观看网页在手机端是否做了适配？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">页面采用流式布局与弹性网格，断点覆盖常见手机、平板与桌面宽度，图片设置最大宽度约束，横竖屏切换时内容会重新排列而非溢出。</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">加载较慢时应该如何处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">先检查当前网络是否稳定，再尝试切换到备用线路或降低清晰度档位。九幺直播在信号波动时更容易出现缓冲，建议在 Wi-Fi 环境下观看高清档位。</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">为什么清晰度档位会自动变化？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">这是自适应码率机制在根据带宽调整，目的是保持画面连续。如果希望固定某一档位，可在播放设置中手动锁定，九幺高清资源同样支持此操作。</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">收藏与点赞状态会被保存吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">页面内的点赞与收藏按钮会即时反馈当前状态，用于标记感兴趣的内容。状态在页面刷新后可能重置，建议同时记录关键词或分类以便再次查找。</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">页面加载资源较多时会影响体验吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">九幺免费在线观看网页对图片启用了延迟加载并控制了展示尺寸，首屏只加载必要资源，其余内容在滚动到可见区域时才请求，以获得更平稳的加载过程。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Editorial</span>
+        <h2>九幺平台近期观察</h2>
+        <p>从页面结构到播放策略，持续做细微但有效的调整，让九幺免费在线观看网页的使用节奏更自然。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <div class="tagline">2026 年 11 月</div>
+          <h3>首屏资源密度优化</h3>
+          <p>将高频入口收敛至首屏可见区域，减少滚动与跳转。此次调整后，移动端从进入首页到点击目标条目的平均操作步数下降明显。</p>
+        </article>
+        <article class="card reveal">
+          <div class="tagline">2026 年 11 月</div>
+          <h3>切换线路提示更明确</h3>
+          <p>九幺直播在拥塞时不再静默等待，而是给出线路切换建议，并在切换后保留当前播放进度，降低中断带来的割裂感。</p>
+        </article>
+        <article class="card reveal">
+          <div class="tagline">2026 年 12 月</div>
+          <h3>标签筛选可组合</h3>
+          <p>分类标签与关键词搜索可以同时生效，先按题材筛选再按文字过滤，九幺高清资源的检索效率提升，结果更新更直接。</p>
+        </article>
+        <article class="card reveal">
+          <div class="tagline">2026 年 12 月</div>
+          <h3>播放页信息更克制</h3>
+          <p>去除多余提示条，仅保留清晰度、进度与线路三项关键信息，让画面本身成为注意力中心，减少干扰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>九幺</h4>
+        <p style="font-size:.9rem;color:#a9c9df">九幺免费在线观看网页，围绕九幺直播与九幺高清资源提供清晰、稳定的观看入口与使用说明，持续优化移动端与桌面端体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#platform">平台概览</a></li>
+          <li><a href="#resources">资源筛选</a></li>
+          <li><a href="#quality">观看体验</a></li>
+          <li><a href="#steps">使用步骤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#resources">标签筛选说明</a></li>
+          <li><a href="#quality">清晰度选择</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于页面</h4>
+        <ul>
+          <li>更新日期：2026 年 12 月 24 日</li>
+          <li>适配：手机 / 平板 / 桌面</li>
+          <li>语言：简体中文</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九幺 · 九幺免费在线观看网页</span>
+      <span>关键词：九幺直播 · 九幺高清资源</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九幺",
+  "alternateName":"九幺免费在线观看网页",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"九幺免费在线观看网页，提供九幺直播流畅观看入口与九幺高清资源平台体验说明。",
+  "dateModified":"2026-12-24",
+  "publisher":{"@type":"Organization","name":"九幺"}
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* nav toggle */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* active nav on scroll */
+  var navLinks=Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function syncNav(){
+    var pos=window.scrollY+140,cur=null;
+    sections.forEach(function(s){ if(s.offsetTop<=pos) cur=s; });
+    navLinks.forEach(function(a){
+      var on=cur && a.getAttribute('href')==='#'+cur.id;
+      a.classList.toggle('active',!!on);
+    });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true});
+
+  /* chips + search filtering */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#mediaGrid .media-card'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var catOk = currentCat==='all' || c.dataset.cat===currentCat;
+      var kwOk = !kw || c.dataset.title.toLowerCase().indexOf(kw)>-1;
+      var show = catOk && kwOk;
+      c.style.display = show?'':'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-selected','false');});
+      chip.setAttribute('aria-selected','true');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var liked=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.dataset.likes,10);
+      if(liked){
+        numEl.textContent=base;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+      }else{
+        numEl.textContent=base+1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+      }
+    });
+  });
+
+  /* favorite buttons */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0';
+    });
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+
+  /* reveal on scroll */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+
+  syncNav();
+})();
+</script>
+</body>
+</html>
