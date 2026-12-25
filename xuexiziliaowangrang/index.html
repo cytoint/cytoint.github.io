@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学习资料网_中小学考研资料下载_优质学习资源平台</title>
+<meta name="description" content="学习资料网汇聚小学初中高中与考研学习资料，提供试卷真题、同步课件、电子教材与学习笔记下载，资源更新及时、分类清晰，助力高效备考。">
+<meta name="keywords" content="学习资料网,学习资料下载,中小学学习资料,考研资料,试卷真题,电子教材,同步课件">
+<meta name="theme-color" content="#1f5fa8">
+<link rel="canonical" href="https://www.example-study.com/">
+<meta property="og:title" content="学习资料网_中小学考研资料下载_优质学习资源平台">
+<meta property="og:description" content="汇聚中小学与考研学习资料，提供试卷真题、同步课件、电子教材与学习笔记下载。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "学习资料网",
+  "url": "https://www.example-study.com/",
+  "description": "学习资料网提供中小学、高中与考研学习资料下载，涵盖试卷真题、同步课件、电子教材与学习笔记。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example-study.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "学习资料网",
+  "url": "https://www.example-study.com/",
+  "logo": "https://www.example-study.com/logo.png",
+  "foundingDate": "2016-09-01",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+86-400-800-1234",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1f5fa8;
+  --primary-dark:#164478;
+  --accent:#f2a03d;
+  --accent-dark:#d1821c;
+  --ink:#1c2430;
+  --ink-soft:#44536a;
+  --line:#dbe3ee;
+  --bg:#f4f7fb;
+  --bg-alt:#ffffff;
+  --radius:14px;
+  --shadow-sm:0 2px 8px rgba(28,36,48,.07);
+  --shadow-md:0 10px 28px rgba(31,95,168,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;transition:color .2s ease;}
+a:hover{color:var(--accent-dark);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,.chip:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.6rem,4.2vw,2.5rem);}
+h2{font-size:clamp(1.32rem,3vw,1.8rem);}
+h3{font-size:clamp(1.08rem,2.2vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{margin:0;padding-left:1.2em;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+
+/* 顶部信息条 */
+.topbar{
+  background:var(--primary-dark);
+  color:#e8f0fa;
+  font-size:.83rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.45rem 0;flex-wrap:wrap;}
+.topbar span{display:inline-flex;align-items:center;gap:.35rem;}
+
+/* 头部与导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  box-shadow:var(--shadow-sm);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:inline-flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;color:var(--primary-dark);}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),#3d86d8);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,95,168,.35);
+}
+.nav-toggle{
+  display:none;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;
+  color:var(--primary-dark);font-size:.92rem;font-weight:600;padding:.5rem .85rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--primary);}
+nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem;font-weight:600;
+}
+nav a:hover{background:#e8f0fb;color:var(--primary-dark);}
+nav a.active{background:var(--primary);color:#fff;}
+
+/* 首屏 */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(1100px 480px at 82% 12%,rgba(242,160,61,.22),transparent 62%),
+    linear-gradient(150deg,var(--primary-dark) 0%,var(--primary) 55%,#2f7ccb 100%);
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.6rem,6vw,4.2rem);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;bottom:-42%;width:60vw;height:60vw;
+  border-radius:50%;background:rgba(255,255,255,.06);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:#ffd699;}
+.hero-lead{font-size:clamp(1rem,2vw,1.12rem);color:#e4eefb;max-width:36em;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.6rem;}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;color:#f2f7ff;
+}
+.search-box{
+  display:flex;background:#fff;border-radius:12px;padding:.35rem;box-shadow:var(--shadow-md);max-width:32rem;
+}
+.search-box input{
+  flex:1;border:0;background:transparent;font-size:1rem;padding:.6rem .8rem;color:var(--ink);min-width:0;
+}
+.search-box input::placeholder{color:#93a2b8;}
+.search-box button{
+  border:0;cursor:pointer;background:var(--accent);color:#3a2400;font-weight:700;font-size:.95rem;
+  border-radius:9px;padding:.65rem 1.2rem;transition:background .2s ease;
+}
+.search-box button:hover{background:#ffb552;}
+.search-tip{font-size:.85rem;color:#cddef5;margin:.6rem 0 0;min-height:1.3em;}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:2rem;}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.85rem 1rem;}
+.stat b{display:block;font-size:1.32rem;color:#ffd699;}
+.stat span{font-size:.82rem;color:#dbe8f8;}
+
+.hero-card{
+  background:#fff;border-radius:var(--radius);padding:1.2rem;box-shadow:0 18px 40px rgba(10,32,58,.3);
+  color:var(--ink);
+}
+.hero-card h3{font-size:1rem;color:var(--primary-dark);display:flex;align-items:center;gap:.5rem;}
+.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.hero-card ul{list-style:none;padding:0;margin:0;}
+.hero-card li{
+  display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;padding:.55rem 0;border-bottom:1px dashed var(--line);
+}
+.hero-card li:last-child{border-bottom:0;}
+.hero-card li span{color:var(--ink-soft);}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;color:var(--primary);
+  background:#e6effb;border-radius:999px;padding:.25rem .8rem;margin-bottom:.7rem;
+}
+.bg-alt{background:var(--bg-alt);}
+.bg-alt + .bg-alt{background:var(--bg);}
+
+/* 筛选标签 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);font-size:.88rem;font-weight:600;
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip[aria-pressed="true"],.chip.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+
+/* 资源卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.2rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:#b9d0ea;}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9f0f9;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(22,68,120,.9);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .65rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.02rem;margin-bottom:.4rem;}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.card-meta{display:flex;gap:.8rem;font-size:.78rem;color:#7b8aa1;margin-bottom:.85rem;flex-wrap:wrap;}
+.card-actions{display:flex;gap:.55rem;margin-top:auto;align-items:center;}
+.btn{
+  border:1px solid var(--primary);background:var(--primary);color:#fff;font-size:.85rem;font-weight:700;
+  padding:.45rem .9rem;border-radius:9px;cursor:pointer;transition:all .2s ease;
+}
+.btn:hover{background:var(--primary-dark);border-color:var(--primary-dark);}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover{background:#eaf1fb;color:var(--primary-dark);border-color:var(--primary);}
+.btn.liked{background:#ffe9d2;border-color:var(--accent);color:#8a5200;}
+.btn.fav{background:#e8f5ee;border-color:#2f9b6c;color:#1b6b49;}
+.count{font-variant-numeric:tabular-nums;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;font-size:.95rem;
+}
+
+/* 特色说明 */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.feature:hover{border-color:#b9d0ea;box-shadow:var(--shadow-md);}
+.feature .icon{
+  width:2.6rem;height:2.6rem;border-radius:10px;display:grid;place-items:center;
+  background:#e6effb;color:var(--primary-dark);font-size:1.15rem;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.02rem;}
+.feature p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* 编辑推荐 双栏 */
+.editorial{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center;}
+.editorial figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-md);}
+.editorial blockquote{
+  margin:1.2rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--accent);
+  background:#fff6e9;border-radius:0 10px 10px 0;color:var(--ink-soft);font-size:.93rem;
+}
+.list-check{list-style:none;padding:0;margin:1rem 0 0;}
+.list-check li{position:relative;padding-left:1.6rem;margin-bottom:.55rem;font-size:.94rem;color:var(--ink-soft);}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:0;color:#2f9b6c;font-weight:800;
+}
+
+/* 资讯列表 */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);}
+.news-item time{font-size:.78rem;color:#7b8aa1;letter-spacing:.02em;}
+.news-item h3{font-size:1.02rem;margin:.35rem 0 .5rem;}
+.news-item p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:52rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s ease;
+}
+.faq details[open]{border-color:#b9d0ea;box-shadow:var(--shadow-sm);}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;color:var(--primary-dark);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent-dark);font-weight:800;}
+.faq details[open] summary::after{content:"－";}
+.faq p{margin:.75rem 0 0;font-size:.92rem;color:var(--ink-soft);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.4rem);
+  display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta h2{margin-bottom:.35rem;color:#fff;}
+.cta p{margin:0;color:#d7e6f9;}
+.cta .btn{background:var(--accent);border-color:var(--accent);color:#3a2400;padding:.7rem 1.4rem;font-size:.95rem;}
+.cta .btn:hover{background:#ffb552;border-color:#ffb552;}
+
+/* 页脚 */
+.site-footer{background:#12233a;color:#b9c9dd;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer a{color:#b9c9dd;font-size:.9rem;}
+.site-footer a:hover{color:#ffd699;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ea2bb;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-md);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s ease;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--primary-dark);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2430;color:#fff;font-size:.88rem;padding:.65rem 1.15rem;border-radius:10px;
+  box-shadow:var(--shadow-md);opacity:0;visibility:hidden;transition:all .28s ease;z-index:80;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{max-width:34rem;}
+  .editorial{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .topbar .wrap{font-size:.78rem;}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+  nav{
+    display:none;width:100%;order:3;
+    border-top:1px solid var(--line);padding:.6rem 0 .3rem;
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.15rem;}
+  nav a{padding:.65rem .8rem;}
+  .header-inner{flex-wrap:wrap;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .search-box{flex-direction:column;gap:.5rem;background:transparent;padding:0;box-shadow:none;}
+  .search-box input{background:#fff;border-radius:10px;padding:.75rem .9rem;width:100%;}
+  .search-box button{width:100%;padding:.8rem;}
+  .cta{text-align:left;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr;}
+  .hero-badges{gap:.45rem;}
+  .stat b{font-size:1.15rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>📚 学习资料网 · 每日更新 · 已服务 1,200 万学习者</span>
+    <span>客服热线：400-800-1234</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="学习资料网 首页">
+      <span class="logo-mark" aria-hidden="true">学</span>
+      <span>学习资料网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#resources">资料专区</a></li>
+        <li><a href="#why">平台优势</a></li>
+        <li><a href="#editorial">备考指南</a></li>
+        <li><a href="#news">学习资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">学习资料网，让每一份<em>学习资料</em>都清晰可查、随取随用</h1>
+        <p class="hero-lead">从小学到考研，从同步讲义到历年真题，学习资料网把分散在各地的优质学习资源重新整理成体系。清晰的学段分类、可检索的标签和完整的使用说明，让你少走弯路，把时间真正用在理解与练习上。</p>
+        <div class="hero-badges">
+          <span class="badge">📘 中小学同步资料</span>
+          <span class="badge">🎯 高考志愿与真题</span>
+          <span class="badge">🧪 考研公共课专业课</span>
+          <span class="badge">🌱 素养拓展阅读</span>
+        </div>
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px;">搜索学习资料</label>
+          <input id="searchInput" type="search" placeholder="输入学段、学科或资料名称，如“高一数学”“考研英语真题”" autocomplete="off">
+          <button type="submit">立即查找</button>
+        </form>
+        <p class="search-tip" id="searchTip" role="status" aria-live="polite">试试搜索“试卷”“课件”“笔记”等关键词，下方资料卡片会实时过滤。</p>
+
+        <div class="stats">
+          <div class="stat"><b>42 万+</b><span>在库学习资料</span></div>
+          <div class="stat"><b>1,200 万</b><span>累计下载人次</span></div>
+          <div class="stat"><b>18 个</b><span>覆盖学科门类</span></div>
+          <div class="stat"><b>每日</b><span>人工审核上新</span></div>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="本周热门资料">
+        <h3><span class="dot" aria-hidden="true"></span>本周学习者下载榜</h3>
+        <ul>
+          <li><a href="#resources">高一数学必修一同步讲义</a><span>8,420 次</span></li>
+          <li><a href="#resources">2026 考研英语一真题精解</a><span>7,115 次</span></li>
+          <li><a href="#resources">初中物理力学专题练习</a><span>6,308 次</span></li>
+          <li><a href="#resources">语文作文素材积累手册</a><span>5,744 次</span></li>
+          <li><a href="#resources">九年级中考化学实验清单</a><span>5,120 次</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 资料专区 -->
+  <section id="resources" class="bg-alt" aria-labelledby="resTitle" style="scroll-margin-top:84px;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资料专区</span>
+        <h2 id="resTitle">按学段与用途整理的学习资料库</h2>
+        <p>学习资料网坚持“一套资料讲清一个问题”，每份资源都标注适用学段、科目与推荐使用场景。你可以用下方标签快速筛选，也可以直接搜索资料名称。</p>
+      </div>
+
+      <div class="filters" id="filterBar" role="group" aria-label="资料分类筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="小学" aria-pressed="false">小学</button>
+        <button class="chip" data-filter="初中" aria-pressed="false">初中</button>
+        <button class="chip" data-filter="高中" aria-pressed="false">高中</button>
+        <button class="chip" data-filter="考研" aria-pressed="false">考研</button>
+        <button class="chip" data-filter="素养" aria-pressed="false">素养拓展</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="高中">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=640&q=70" alt="高中学习资料网数学同步讲义页面与笔记" loading="lazy">
+            <span class="card-tag">高中</span>
+          </div>
+          <div class="card-body">
+            <h3>高一数学必修一同步讲义</h3>
+            <p>覆盖集合、函数与指数对数三大模块，配套例题解析与分层练习，适合开学预热与单元复习。</p>
+            <div class="card-meta"><span>数学</span><span>PDF / 86 页</span></div>
+            <div class="card-actions">
+              <button class="btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="count">128</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="考研">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=640&q=70" alt="考研学习资料网英语真题精解书籍与笔记" loading="lazy">
+            <span class="card-tag">考研</span>
+          </div>
+          <div class="card-body">
+            <h3>2026 考研英语一真题精解</h3>
+            <p>逐题拆解长难句与选项逻辑，附高频词汇表和作文框架，帮助考生把控阅读节奏与写作结构。</p>
+            <div class="card-meta"><span>英语</span><span>PDF / 142 页</span></div>
+            <div class="card-actions">
+              <button class="btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="count">96</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="初中">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=640&q=70" alt="初中学习资料网物理力学专题练习册" loading="lazy">
+            <span class="card-tag">初中</span>
+          </div>
+          <div class="card-body">
+            <h3>初中物理力学专题练习</h3>
+            <p>以受力分析为主线，串起压强、浮力与简单机械，配图解步骤，适合期中前的针对性强化。</p>
+            <div class="card-meta"><span>物理</span><span>PDF / 64 页</span></div>
+            <div class="card-actions">
+              <button class="btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="count">87</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="小学">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=640&q=70" alt="小学学习资料网语文阅读与看图写话练习" loading="lazy">
+            <span class="card-tag">小学</span>
+          </div>
+          <div class="card-body">
+            <h3>小学语文阅读与写话训练</h3>
+            <p>按年级编排短文阅读与看图写话，题目强调审题顺序与表达条理，适合家长陪读和孩子自练。</p>
+            <div class="card-meta"><span>语文</span><span>PDF / 52 页</span></div>
+            <div class="card-actions">
+              <button class="btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="count">74</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="高中">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=640&q=70" alt="高中学习资料网化学实验清单与装置图" loading="lazy">
+            <span class="card-tag">高中</span>
+          </div>
+          <div class="card-body">
+            <h3>高中化学实验原理清单</h3>
+            <p>归纳物质制备、分离提纯与检验的常见装置，附误差分析思路，帮助建立实验题的答题框架。</p>
+            <div class="card-meta"><span>化学</span><span>PDF / 78 页</span></div>
+            <div class="card-actions">
+              <button class="btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="count">68</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="素养">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?auto=format&fit=crop&w=640&q=70" alt="素养拓展学习资料网阅读书单与思维方法" loading="lazy">
+            <span class="card-tag">素养拓展</span>
+          </div>
+          <div class="card-body">
+            <h3>青少年思维方法阅读书单</h3>
+            <p>围绕逻辑表达、信息整理与批判性阅读挑选书目，附每本书的阅读任务卡，适合周末整块时间使用。</p>
+            <div class="card-meta"><span>综合</span><span>PDF / 36 页</span></div>
+            <div class="card-actions">
+              <button class="btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="count">61</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="考研">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=640&q=70" alt="考研学习资料网政治复习时间轴与知识点卡片" loading="lazy">
+            <span class="card-tag">考研</span>
+          </div>
+          <div class="card-body">
+            <h3>考研政治知识点时间轴</h3>
+            <p>把零散考点按时间线重组，配高频考点标注与背诵提示，适合冲刺阶段快速过一遍框架。</p>
+            <div class="card-meta"><span>政治</span><span>PDF / 58 页</span></div>
+            <div class="card-actions">
+              <button class="btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="count">54</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="初中">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=640&q=70" alt="初中学习资料网历史年代线索与专题整理" loading="lazy">
+            <span class="card-tag">初中</span>
+          </div>
+          <div class="card-body">
+            <h3>初中历史年代线索整理</h3>
+            <p>以时间为轴串联事件、人物与影响，配简答题答题角度提示，帮助在有限时间里形成完整记忆。</p>
+            <div class="card-meta"><span>历史</span><span>PDF / 47 页</span></div>
+            <div class="card-actions">
+              <button class="btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="count">49</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="why" aria-labelledby="whyTitle" style="scroll-margin-top:84px;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台优势</span>
+        <h2 id="whyTitle">为什么学习者在学习资料网长期停留</h2>
+        <p>资料数量并不是唯一指标。真正影响使用体验的，是分类是否清楚、版本是否准确、说明是否充分。学习资料网在这三件事上反复打磨。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>分类清晰可检索</h3>
+          <p>按学段、学科、用途三级归类，检索结果直接给出适用人群与推荐场景，减少无效下载。</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>内容人工校对</h3>
+          <p>每份学习资料上架前经过编辑核对，修正明显错漏并标注版本日期，页面注明资料来源与使用建议。</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>加载与预览流畅</h3>
+          <p>手机端优先的响应式页面，图片按需加载，资料卡支持快速预览，弱网环境下也能顺畅浏览。</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">🛡</div>
+          <h3>合规与版权意识</h3>
+          <p>只收录可公开分享的学习资料，尊重原作者署名。如发现版权问题，可通过页面反馈渠道快速处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 备考指南 -->
+  <section id="editorial" class="bg-alt" aria-labelledby="edTitle" style="scroll-margin-top:84px;">
+    <div class="wrap editorial">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="学习者使用学习资料网资料制定备考计划" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">备考指南</span>
+        <h2 id="edTitle">把学习资料用对，比下载更多更重要</h2>
+        <p>很多学习者收藏了几十份资料，却始终停在第一页。学习资料网建议采用“一主两辅”的做法：以一个体系完整的讲义为主干，再搭配一份练习和一份错题整理，形成闭环。</p>
+        <ul class="list-check">
+          <li>先看目录与适用说明，确认版本与自己的教材进度一致。</li>
+          <li>练习类资料优先做基础题，做完当天整理错因，不堆积。</li>
+          <li>真题类资料留到阶段末期使用，避免过早耗尽评估价值。</li>
+          <li>每周保留一次回顾时间，把资料中的方法转化为自己的表述。</li>
+        </ul>
+        <blockquote>复习的节奏感来自稳定的计划，而不是材料的数量。学习资料网希望你在每次下载前，都清楚这份文件要解决哪一个具体问题。</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- 学习资讯 -->
+  <section id="news" aria-labelledby="newsTitle" style="scroll-margin-top:84px;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">学习资讯</span>
+        <h2 id="newsTitle">近期资料更新与学习动态</h2>
+        <p>学习资料网每周整理资料库的更新情况与学习方法类内容，帮助学习者掌握节奏变化。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-22">2026 年 12 月 22 日</time>
+          <h3>期末复习资料集中上新</h3>
+          <p>面向初高中各年级的期末专题资料已完成校对，覆盖重点章节的知识梳理与常见题型，适合考前两周使用。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-19">2026 年 12 月 19 日</time>
+          <h3>考研冲刺资料精简版发布</h3>
+          <p>针对最后阶段的时间紧张问题，学习资料网将政治与数学的高频考点压缩为精简清单，方便碎片时间反复翻看。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-16">2026 年 12 月 16 日</time>
+          <h3>小学寒假阅读任务卡上线</h3>
+          <p>结合假期阅读习惯，推出按天编排的小任务卡，家长可按周检查完成情况，帮助孩子保持稳定的阅读节奏。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-12">2026 年 12 月 12 日</time>
+          <h3>资料标签体系升级</h3>
+          <p>平台对学习资料的标签做了统一规范，新增适用场景与推荐学时标注，检索时能更快定位到匹配的资料。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-08">2026 年 12 月 8 日</time>
+          <h3>错题整理模板开放下载</h3>
+          <p>模板提供错因分类、知识点定位与复练日期三栏结构，便于学习者在整理过程中形成自己的复习线索。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-04">2026 年 12 月 4 日</time>
+          <h3>素养拓展栏目新增专题</h3>
+          <p>新增信息辨别与逻辑表达两个专题，配阅读材料和讨论问题，适合家长与孩子共同完成。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-alt" aria-labelledby="faqTitle" style="scroll-margin-top:84px;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于学习资料网的常见疑问</h2>
+        <p>点击问题即可展开查看说明。若仍有疑问，可通过页脚的反馈渠道联系我们。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>学习资料网上的资料可以直接用于教学或自学吗？</summary>
+          <p>可以。平台上的学习资料以教学与自学场景为出发点整理，页面标注了适用学段与建议用量，便于教师备课参考或学生自主安排。</p>
+        </details>
+        <details>
+          <summary>资料版本与教材进度不一致怎么办？</summary>
+          <p>建议先核对资料页面标注的版本日期与适用年级。若差异较大，可在搜索框中补充版本关键词重新检索，或通过反馈渠道告诉我们你需要的版本。</p>
+        </details>
+        <details>
+          <summary>为什么下载的有些资料是 PDF 合并文件？</summary>
+          <p>为方便打印与批注，学习资料网将同一专题的讲义、练习和答案合并为一个 PDF，并在开头提供目录，可按需跳转查看。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏会保存多久？</summary>
+          <p>点赞与收藏状态会保存在当前设备的浏览器中，便于你下次打开页面时快速找回感兴趣的资料。清除浏览器数据后状态会重置。</p>
+        </details>
+        <details>
+          <summary>如何反馈资料错误或版权问题？</summary>
+          <p>在资料页面或其所在栏目页底部均可找到反馈入口，说明资料名称与问题类型即可。我们会在收到反馈后核实处理并及时更新内容。</p>
+        </details>
+      </div>
+
+      <div class="cta" style="margin-top:2.2rem;">
+        <div>
+          <h2>订阅每周资料更新提醒</h2>
+          <p>留下邮箱，每周一获取学习资料网的新增资料清单与学习方法建议。</p>
+        </div>
+        <button class="btn" id="subscribeBtn" type="button">立即订阅更新</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>学习资料网</h4>
+        <p style="font-size:.9rem;margin:0 0 .8rem;">专注学习资料整理与分享的平台，覆盖小学、初中、高中与考研阶段，让查找资料变得简单可靠。</p>
+        <p style="font-size:.88rem;margin:0;">联系邮箱：service@example-study.com</p>
+      </div>
+      <div>
+        <h4>资料分类</h4>
+        <ul>
+          <li><a href="#resources">小学学习资料</a></li>
+          <li><a href="#resources">初中学习资料</a></li>
+          <li><a href="#resources">高中学习资料</a></li>
+          <li><a href="#resources">考研学习资料</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#why">平台优势说明</a></li>
+          <li><a href="#editorial">备考指南</a></li>
+          <li><a href="#news">学习资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#top">返回首页</a></li>
+          <li><a href="#resources">资料专区</a></li>
+          <li><a href="#faq">版权与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 学习资料网 · 保留所有权利</span>
+      <span>学习资料整理的每一步，都为了让理解更顺畅</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选与搜索 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var grid = document.getElementById('cardGrid');
+  var currentFilter = 'all';
+  var emptyTip = null;
+
+  function applyFilterAndSearch(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyTip){
+        emptyTip = document.createElement('p');
+        emptyTip.className = 'empty-tip';
+        grid.appendChild(emptyTip);
+      }
+      emptyTip.textContent = '没有找到匹配的学习资料，试试更换关键词或切换到“全部”分类。';
+      searchTip.textContent = '未找到匹配结果，请调整关键词或分类。';
+    }else if(emptyTip){
+      emptyTip.remove();
+      emptyTip = null;
+    }
+    if(kw && visible > 0){
+      searchTip.textContent = '已为你筛选出 ' + visible + ' 份相关学习资料。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilterAndSearch();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      applyFilterAndSearch();
+      if(!searchInput.value.trim()){
+        searchTip.textContent = '试试搜索“试卷”“课件”“笔记”等关键词，下方资料卡片会实时过滤。';
+      }
+    }, 180);
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(){
+    applyFilterAndSearch();
+    var kw = searchInput.value.trim();
+    if(kw){
+      showToast('已按“' + kw + '”为你筛选学习资料');
+      document.getElementById('resources').scrollIntoView({behavior:'smooth'});
+    }else{
+      showToast('请输入要查找的学习资料关键词');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('fav');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入你的学习资料收藏' : '已取消收藏');
+    });
+  });
+
+  /* 订阅 */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('订阅成功，每周一我们将发送资料更新提醒');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['top','resources','why','editorial','news','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#siteNav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      var target = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', target === current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
