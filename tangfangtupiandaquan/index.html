@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汤方图片大全大图_养生汤方实拍图片_煲汤汤谱图集</title>
+<meta name="description" content="汤方图片大全大图专区，汇集四时养生汤方实拍大图、汤料配比与煲制步骤，附高清图库检索、常见问题与汤方要点解读。">
+<meta name="keywords" content="汤方图片大全大图,养生汤方,煲汤汤谱,汤料配比,四季汤方">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1f7a5a;
+  --main-dark:#155c43;
+  --main-soft:#e6f2ec;
+  --accent:#d98324;
+  --accent-soft:#fbeee0;
+  --ink:#22302c;
+  --ink-2:#4a5b55;
+  --line:#d5e2db;
+  --bg:#f4f8f6;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,60,46,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 5%;}
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--main-dark),var(--main));
+  color:#eaf6f1;
+  font-size:.82rem;
+  text-align:center;
+  padding:.45rem 5%;
+  letter-spacing:.02em;
+}
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;color:var(--main-dark);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.01em;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#4bb98e,var(--main-dark));
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--main-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;color:var(--main-dark);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav a{
+  font-size:.95rem;color:var(--ink-2);font-weight:600;padding:.3rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav a:hover,nav a:focus-visible{color:var(--main-dark);border-bottom-color:var(--accent);text-decoration:none;}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eaf5f0 0%,#f7fbf9 55%,#fdf3e6 100%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0 3.6rem;
+}
+.hero h1{
+  font-size:clamp(1.6rem,3.4vw,2.35rem);line-height:1.35;margin:0 0 1rem;
+  color:var(--main-dark);letter-spacing:.01em;
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.4rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.hero-tags span{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .85rem;font-size:.82rem;color:var(--main-dark);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 6px 18px rgba(31,122,90,.25);}
+.btn-primary:hover{background:var(--main-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:var(--white);color:var(--main-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--main);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+/* 通用 section */
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--accent);background:var(--accent-soft);border-radius:999px;
+  padding:.18rem .8rem;margin-bottom:.7rem;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.32rem,2.6vw,1.75rem);margin:0 0 .6rem;color:var(--main-dark);
+}
+.section-head p{margin:0;color:var(--ink-2);max-width:52em;}
+/* 图库筛选 */
+.gallery-panel{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .85rem;font-size:.95rem;color:var(--ink);background:#fbfefd;
+}
+.search-box input:focus{outline:3px solid rgba(31,122,90,.22);border-color:var(--main);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fbfefd;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.85rem;font-weight:600;
+  cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark);}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main);}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.gallery-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(24,60,46,.14);}
+.card figure{margin:0;position:relative;overflow:hidden;}
+.card figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .45s;}
+.card:hover figure img{transform:scale(1.06);}
+.card .badge{
+  position:absolute;left:.75rem;top:.75rem;background:rgba(21,92,67,.88);color:#fff;
+  font-size:.75rem;padding:.2rem .65rem;border-radius:999px;font-weight:600;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.04rem;color:var(--main-dark);}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+.card-meta{font-size:.8rem;color:#7b8b85;display:flex;justify-content:space-between;align-items:center;gap:.5rem;}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfefd;border-radius:8px;padding:.36rem .68rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--main);color:var(--main-dark);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a25f10;}
+.mini-btn.saved{background:var(--main-soft);border-color:var(--main);color:var(--main-dark);}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-2);background:var(--white);
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;font-size:.95rem;
+}
+/* 解析 section */
+.analysis-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.analysis-item{
+  background:var(--white);border-left:4px solid var(--main);border-radius:10px;
+  padding:1.15rem 1.3rem;box-shadow:var(--shadow);
+}
+.analysis-item h3{margin:.1rem 0 .5rem;font-size:1.05rem;color:var(--main-dark);}
+.analysis-item p{margin:0;font-size:.92rem;color:var(--ink-2);}
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);}
+.timeline li{list-style:none;margin:0 0 1.4rem;position:relative;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.95rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:var(--main);box-shadow:0 0 0 4px var(--main-soft);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--main-dark);}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2);}
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--main-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--main-soft);}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .arrow{transition:transform .22s;font-size:.85rem;color:var(--accent);}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.91rem;color:var(--ink-2);}
+/* 数据 strip */
+.stats{
+  background:linear-gradient(135deg,var(--main-dark),var(--main));
+  color:#e9f5ef;border-radius:var(--radius);
+}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;padding:2rem 1.2rem;text-align:center;}
+.stats-grid strong{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff;letter-spacing:.02em;}
+.stats-grid span{font-size:.86rem;opacity:.92;}
+/* 页脚 */
+.site-footer{background:#16302a;color:#c9dcd5;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem;}
+.site-footer a{color:#bcd6cd;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;
+}
+/* 浮动按钮 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:0;background:var(--main);color:#fff;
+  font-size:1.05rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,122,90,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--main-dark);transform:translateY(-3px);}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1a3a30;color:#eaf6f1;padding:.62rem 1.2rem;border-radius:999px;
+  font-size:.87rem;box-shadow:0 10px 26px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0;}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  nav.open{max-height:320px;}
+  nav ul{flex-direction:column;gap:0;padding:.4rem 5%;}
+  nav li{border-bottom:1px solid var(--line);}
+  nav li:last-child{border-bottom:0;}
+  nav a{display:block;padding:.85rem 0;}
+  .gallery-grid{grid-template-columns:1fr;}
+  .analysis-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.3rem 0;}
+  .hero h1{font-size:1.5rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">汤方图片大全大图 · 高清实拍图集 · 四时汤料配比参考</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="mark">汤</span>汤方图片大全大图
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      ☰ 目录
+    </button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery">汤方图库</a></li>
+        <li><a href="#detail">图集解析</a></li>
+        <li><a href="#season">四时排序</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#footer">关于图库</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">汤方图片大全大图：一册可直接对照煲制的汤谱图库</h1>
+        <p class="lead">
+          这里收录四时养生汤方的实拍大图与汤料配比细节，从清润的莲藕百合汤到浓醇的当归黄芪牛尾汤，
+          每张汤方图片都标注主料、辅料与火候时长。看图选汤、照图备料，
+          让“汤方图片大全大图”成为厨房里最省心的参考。
+        </p>
+        <div class="hero-tags">
+          <span>高清实拍</span>
+          <span>汤料配比</span>
+          <span>火候时长</span>
+          <span>四季分类</span>
+          <span>图解步骤</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#gallery">浏览汤方图片</a>
+          <a class="btn btn-ghost" href="#faq">煲汤常见疑问</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=70" alt="砂锅中清炖老火靓汤实拍大图，汤面浮着红枣与枸杞" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">汤方图库</span>
+        <h2 id="galleryTitle">按季节与功效筛选汤方图片大全大图</h2>
+        <p>下列均为汤方图片大全大图中的精选大图，可输入汤名、主料或功效关键词即时筛选，也可点击标签快速定位。每张卡片都附有汤料克重与建议煲制时间。</p>
+      </div>
+
+      <div class="gallery-panel">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索汤方图片</label>
+          <input type="search" id="searchInput" placeholder="搜索汤名、主料或功效，如：莲藕、祛湿、清润" autocomplete="off">
+        </div>
+        <div class="chips" id="chipBar">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="春">春季</button>
+          <button class="chip" data-filter="夏">夏季</button>
+          <button class="chip" data-filter="秋">秋季</button>
+          <button class="chip" data-filter="冬">冬季</button>
+          <button class="chip" data-filter="清润">清润</button>
+          <button class="chip" data-filter="滋补">滋补</button>
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+
+        <article class="card" data-season="春" data-tag="清润 祛湿" data-keywords="木棉花 赤小豆 薏米 春季 祛湿 清润">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1578865173032-3d1f0d28c6aa?auto=format&fit=crop&w=800&q=70" alt="木棉花赤小豆薏米祛湿汤方大图，汤色清亮可见赤小豆颗粒" loading="lazy" width="800" height="600">
+            <span class="badge">春季 · 祛湿</span>
+          </figure>
+          <div class="card-body">
+            <h3>木棉花赤小豆薏米祛湿汤</h3>
+            <p>木棉花15g、赤小豆30g、炒薏米30g、猪骨400g。先将赤小豆与薏米浸泡两小时，大火滚后转小火煲100分钟，汤色清亮、豆香明显。</p>
+            <div class="card-meta"><span>时长 100 分钟</span><span>4 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">128</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-season="夏" data-tag="清润" data-keywords="冬瓜 荷叶 鸭 夏季 清润 消暑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1603134285229-8a17ca3b40a1?auto=format&fit=crop&w=800&q=70" alt="冬瓜荷叶老鸭汤高清汤方图片，冬瓜连皮切块与荷叶同炖" loading="lazy" width="800" height="600">
+            <span class="badge">夏季 · 消暑</span>
+          </figure>
+          <div class="card-body">
+            <h3>冬瓜荷叶老鸭汤</h3>
+            <p>连皮冬瓜800g、干荷叶半张、老鸭半只、蜜枣两颗。鸭肉焯水去沫后与荷叶同炖90分钟，再下冬瓜续煲30分钟，收尾撒少许盐。</p>
+            <div class="card-meta"><span>时长 120 分钟</span><span>5 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">204</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-season="秋" data-tag="清润" data-keywords="雪梨 无花果 百合 秋季 润燥 清润">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="雪梨无花果百合润燥汤方图片，汤中有整只雪梨与淡黄汤色" loading="lazy" width="800" height="600">
+            <span class="badge">秋季 · 润燥</span>
+          </figure>
+          <div class="card-body">
+            <h3>雪梨无花果百合汤</h3>
+            <p>雪梨两个、干无花果5枚、干百合20g、南北杏各10g、瘦肉300g。雪梨去核连皮切块，全部材料冷水下锅，煲85分钟即可，甜味自足。</p>
+            <div class="card-meta"><span>时长 85 分钟</span><span>3 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">176</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-season="冬" data-tag="滋补" data-keywords="当归 黄芪 牛尾 冬季 滋补 气血">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1534928761028-3a4d3c75b0e4?auto=format&fit=crop&w=800&q=70" alt="当归黄芪牛尾滋补汤方大图，深色汤底可见药材与牛尾段" loading="lazy" width="800" height="600">
+            <span class="badge">冬季 · 滋补</span>
+          </figure>
+          <div class="card-body">
+            <h3>当归黄芪牛尾汤</h3>
+            <p>牛尾600g、当归10g、黄芪20g、红枣6颗、姜3片。牛尾冷水下锅焯净血沫，转砂锅小火慢炖两小时，出锅前十分钟加枸杞。</p>
+            <div class="card-meta"><span>时长 120 分钟</span><span>4 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">311</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-season="春" data-tag="清润" data-keywords="莲藕 百合 排骨 春季 清润 健脾">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1543339308-43e59d6b73a6?auto=format&fit=crop&w=800&q=70" alt="莲藕百合排骨汤方图片，莲藕切片沉在乳白汤中" loading="lazy" width="800" height="600">
+            <span class="badge">春季 · 健脾</span>
+          </figure>
+          <div class="card-body">
+            <h3>莲藕百合排骨汤</h3>
+            <p>粉藕750g、干百合25g、猪排骨500g、陈皮一小块。排骨焯水后与陈皮同煲40分钟，加藕与百合再煲60分钟，汤呈微粉乳白。</p>
+            <div class="card-meta"><span>时长 100 分钟</span><span>4 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">149</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-season="秋" data-tag="滋补 清润" data-keywords="霸王花 猪肺 杏仁 秋季 润肺 清润">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="霸王花南北杏猪肺汤方大图，食材分层摆放于白瓷炖盅" loading="lazy" width="800" height="600">
+            <span class="badge">秋季 · 润肺</span>
+          </figure>
+          <div class="card-body">
+            <h3>霸王花南北杏猪肺汤</h3>
+            <p>干霸王花40g、南北杏各12g、猪肺一副、蜜枣2颗。猪肺灌洗至白净后切块飞水，全部材料同煲110分钟，汤清甜带花香。</p>
+            <div class="card-meta"><span>时长 110 分钟</span><span>5 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">97</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-season="冬" data-tag="滋补" data-keywords="黑豆 猪骨 核桃 冬季 滋补 温补">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=800&q=70" alt="黑豆核桃猪骨汤方图片，汤色乌亮，黑豆沉在砂锅底部" loading="lazy" width="800" height="600">
+            <span class="badge">冬季 · 温补</span>
+          </figure>
+          <div class="card-body">
+            <h3>黑豆核桃猪骨汤</h3>
+            <p>青仁黑豆80g、核桃仁40g、猪筒骨500g、红枣5颗。黑豆先干炒至微裂，与焯水后的筒骨同煲120分钟，汤色乌亮、豆味醇厚。</p>
+            <div class="card-meta"><span>时长 120 分钟</span><span>4 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">233</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-season="夏" data-tag="清润" data-keywords="苦瓜 黄豆 排骨 夏季 清润 消暑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="苦瓜黄豆排骨汤高清大图，翠绿苦瓜圈浮于汤面" loading="lazy" width="800" height="600">
+            <span class="badge">夏季 · 清热</span>
+          </figure>
+          <div class="card-body">
+            <h3>苦瓜黄豆排骨汤</h3>
+            <p>苦瓜两条、黄豆60g、排骨450g、陈皮半块。黄豆提前浸泡，苦瓜去瓤切厚圈，全部小火煲95分钟，微苦回甘。</p>
+            <div class="card-meta"><span>时长 95 分钟</span><span>4 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">118</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-season="春" data-tag="滋补" data-keywords="山药 芡实 鸡汤 春季 健脾 滋补">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=70" alt="山药芡实老鸡汤方图片，汤面浮着红枣与山药块" loading="lazy" width="800" height="600">
+            <span class="badge">春季 · 养胃</span>
+          </figure>
+          <div class="card-body">
+            <h3>山药芡实老鸡汤</h3>
+            <p>铁棍山药400g、芡实30g、老母鸡半只、红枣6颗、姜2片。鸡块焯水后先煲60分钟，下山药与芡实续煲50分钟。</p>
+            <div class="card-meta"><span>时长 110 分钟</span><span>4 人份</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">162</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的汤方图片，请更换关键词或清空筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="detail" aria-labelledby="detailTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">图集解析</span>
+        <h2 id="detailTitle">看懂一张汤方大图，需要留意的四个细节</h2>
+        <p>汤方图片大全大图不只是好看，它记录着汤料的下锅顺序、火候与成色。把这些细节读出来，照着煲才不容易失手。</p>
+      </div>
+
+      <div class="analysis-grid">
+        <div class="analysis-item">
+          <h3>汤色判断火候</h3>
+          <p>清汤呈淡黄透亮，多为蔬菜或瘦肉配清润类汤料；乳白汤色常来自骨头的胶质与油脂；深褐色则提示豆类、药材或红肉比重较大。对照汤方大图观察颜色，可以反推自己锅里的火候是否到位。</p>
+        </div>
+        <div class="analysis-item">
+          <h3>汤料克重是骨架</h3>
+          <p>同一款祛湿汤，赤小豆与薏米的比例失衡会让汤发涩。图上标注的克重不是随口写的，四到六人的常规份量里，豆类通常在50至100克之间，药材多在10至30克。</p>
+        </div>
+        <div class="analysis-item">
+          <h3>下锅顺序影响口感</h3>
+          <p>耐煲的豆类、骨头与根茎先行，花类、叶类与鲜果类后放。图片中常见汤料分层摆放，正是提示下锅先后。先下后下错了顺序，汤的清甜度会有明显差别。</p>
+        </div>
+        <div class="analysis-item">
+          <h3>汤面浮油的处理</h3>
+          <p>大图里若汤面干净无厚油，多说明煲后撇过油或采用了瘦肉打底。想让汤清而不腻，可在熄火前用勺沿边撇去浮油，或在冷藏后刮去凝固油脂再复热。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="season" aria-labelledby="seasonTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">四时排序</span>
+        <h2 id="seasonTitle">一年四季的汤方图片大全大图编排逻辑</h2>
+        <p>汤方并非全年通用。按节气编排的图库，便于按当季食材与身体感受挑选，也减少对不当时令的汤料堆叠。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <h3>春季：疏解与健脾并行</h3>
+          <p>气温起伏、湿气渐重，木棉花、赤小豆、炒薏米、山药、芡实是春季汤方图片中出现频率最高的组合。此季汤水宜清不宜厚，煲制时间控制在百分钟上下。</p>
+        </li>
+        <li>
+          <h3>夏季：清润与补液为主</h3>
+          <p>冬瓜、苦瓜、荷叶、老黄瓜、绿豆条这类含水量高的汤料占据主流。图库中夏季汤方多标注“短时煲、少调味”，以保留瓜类清甜，避免长时间高温使汤发酸。</p>
+        </li>
+        <li>
+          <h3>秋季：润燥是核心命题</h3>
+          <p>雪梨、百合、无花果、霸王花、南北杏、沙参玉竹等汤料成为主角。这个季节的大图汤色普遍浅淡，注重清甜回甘，煲制时长多在80至110分钟。</p>
+        </li>
+        <li>
+          <h3>冬季：温补与醇厚收尾</h3>
+          <p>当归、黄芪、黑豆、核桃、牛尾、羊肉类汤方增多，汤色深、气味浓。冬季图库强调焯水去腥与撇油，长时小火慢炖通常需两小时以上。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="图库数据概览">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div><strong>860+</strong><span>汤方实拍大图</span></div>
+        <div><strong>4 季</strong><span>节气分类编排</span></div>
+        <div><strong>160 款</strong><span>汤料配比标注</span></div>
+        <div><strong>24 小时</strong><span>新图持续更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于汤方图片大全大图的常见疑问</h2>
+        <p>整理自图库浏览与整理过程中的高频问题，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">汤方图片大图里的克重是生料还是干料？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>豆类、干货、药材类均按干料标注，鲜肉类按生重标注。若使用的是已泡发的豆类，可在此基础上适当下调两成左右，避免汤味过稠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">四到五人份的汤方，可以按人数直接等比缩放吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>水量可以等比缩放，但药材与豆类不宜简单加倍。药材增幅建议不超过原量的五成，否则味道容易压过汤的鲜度；煲制时间也需略微延长而非缩短。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">汤方大图里的汤色很清，自己煲出来却很浑，是什么原因？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>常见原因有三：食材未焯水去沫、全程大火导致脂肪乳化、或中途频繁搅动。建议冷水下料、沸后转小火、保持锅盖微开，并在熄火前撇油。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">同一款汤方，春夏用和秋冬用有区别吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>有区别。温补类汤方在夏季需减少药材量并缩短煲制时间，清润类汤方在秋冬则应加长煲制、增加鲜肉比重，让汤性更平和。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">图库中的汤方适合哪些人群参考？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>汤方图片大全大图提供的是家常饮食参考，不替代专业建议。孕期、慢病人群或对特定食材过敏者，请先咨询专业人士后再调整汤料。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>汤方图片大全大图</h3>
+        <p>以高清实拍图记录四时汤方，标注汤料配比、火候时长与下锅顺序，为家庭煲汤提供可对照的图文参考。汤方图片大全大图将持续补充新季汤款与细节图解。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#gallery">汤方图库筛选</a></li>
+          <li><a href="#detail">汤方图集解析</a></li>
+          <li><a href="#season">四时汤方排序</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>汤方专题</h3>
+        <ul>
+          <li><a href="#gallery">春季祛湿汤方</a></li>
+          <li><a href="#gallery">夏季清润汤方</a></li>
+          <li><a href="#gallery">秋季润燥汤方</a></li>
+          <li><a href="#gallery">冬季温补汤方</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 汤方图片大全大图 · 家庭汤谱图文参考</span>
+      <span>内容仅供饮食参考，不构成专业意见</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "汤方图片大全大图",
+  "alternateName": "汤方图片大全大图_养生汤方实拍图片图集",
+  "url": "https://example.com/tangfang-tupian",
+  "description": "汤方图片大全大图专区，汇集四时养生汤方实拍大图、汤料配比与煲制步骤，支持高清图库检索与汤方要点解读。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "汤方图片大全大图",
+    "description": "专注家庭汤谱图文整理与实拍图集维护。"
+  },
+  "about": "汤方图片、养生汤方、煲汤汤谱、汤料配比"
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 筛选 + 搜索
+  var grid = document.getElementById('galleryGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chipBar = document.getElementById('chipBar');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var season = card.getAttribute('data-season');
+      var tags = card.getAttribute('data-tag');
+      var keys = card.getAttribute('data-keywords') + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent;
+      var matchFilter = (activeFilter === 'all') || season === activeFilter || tags.indexOf(activeFilter) !== -1;
+      var matchKw = kw === '' || keys.toLowerCase().indexOf(kw) !== -1;
+      var show = matchFilter && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chipBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chipBar.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    activeFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 & 收藏
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+        likeBtn.firstChild.nodeValue = '♥ 已赞 ';
+        showToast('已为这张汤方图片点赞');
+      }else{
+        numEl.textContent = n - 1;
+        likeBtn.firstChild.nodeValue = '♡ 点赞 ';
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.toggle('saved')){
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已收藏该汤方，方便稍后对照煲制');
+      }else{
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    }
+  });
+
+  // FAQ 展开折叠
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
